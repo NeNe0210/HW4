@@ -42,6 +42,27 @@ public abstract class myAbstractSpaceship implements Spaceship {
     public Set<? extends CrewMember> getCrewMembers() {
         return crewMembers;
     }
-    }
-    
+    @Override
+	public int hashCode() {
+		return name.hashCode();
+	}
+    @Override
+	public boolean equals(Object other) {
+		if (!(other instanceof myAbstractSpaceship)) {
+			return false;
+		}
+		myAbstractSpaceship otherShip = (myAbstractSpaceship) other;
+		return this.name.equals(otherShip.name);
+	}
+    @Override
+    public String toString() {
+        return getClass().getSimpleName()
+                + "\n\tName=" + name
+                + "\n\tCommissionYear=" + commissionYear
+                + "\n\tMaximalSpeed=" + maximalSpeed
+                + "\n\tFirePower=" + getFirePower()
+                + "\n\tCrewMembers=" + crewMembers.size()
+                + "\n\tAnnualMaintenanceCost=" + getAnnualMaintenanceCost();
 
+    }
+}
