@@ -44,6 +44,5 @@ public class TransportShip extends myAbstractSpaceship {
 		+ "\n\tPassengerCapacity=" + passengerCapacity;
 		
 	}
-	// TODO (Question 3): ships also need toString, equals and hashCode.
-	// Decide in which classes they should be written.
+
 }

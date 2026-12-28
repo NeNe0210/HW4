@@ -33,7 +33,7 @@ public abstract class myAbstractBattleship extends myAbstractSpaceship {
 	@Override 
 	public String toString() {
 		return super.toString() 
-		+ "\n\t WeaponArray=" + weapons;
+		+ "\n\tWeaponArray=" + weapons;
 		
 	}
 }
