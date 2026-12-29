@@ -27,7 +27,6 @@ public class StarfleetController {
 		view.setDecommissionCallback((ship) -> decommission(ship));
 		view.setReportCallback(() -> report());
 
-		report();
 		refresh();
 	}
 
