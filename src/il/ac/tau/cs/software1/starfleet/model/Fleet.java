@@ -11,7 +11,7 @@ import java.util.List;
  * The fleet does not know who its listeners are, or what they do.
  */
 public class Fleet {
-
+	private List<FleetListener> listeners = new ArrayList<>();
 	// The ships of the fleet, in the order in which they were added
 	private List<Spaceship> ships = new ArrayList<>();
 
@@ -44,11 +44,13 @@ public class Fleet {
 
 	// Adds a listener: from now on, it is called after every change of the fleet
 	public void addListener(FleetListener listener) {
-		// TODO (Question 11): implement
+		listeners.add(listener);
 	}
 
 	// Calls all the listeners of the fleet, in the order in which they were added
 	private void notifyListeners() {
-		// TODO (Question 11): implement
+		for (FleetListener listener : listeners) {
+			listener.fleetChanged();
+		}
 	}
 }
